@@ -3,7 +3,8 @@ Building a data warehouse with SQL server, including ETL process, data modeling 
 This project demonstrates a data warehousing and analytical solution, from building a data warehouse and generating insights. 
 
 ---
-## Project Requirements
+## <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/316d2f4d-2e5b-4b46-a12b-d68fec38f99a" />
+Project Requirements
 
 ### Building the Data Warehouse (Data Engineering)
 #### Objective
